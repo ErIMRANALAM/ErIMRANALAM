@@ -12,7 +12,6 @@
   <a href="https://imranalam.in"><img src="https://img.shields.io/badge/Portfolio-imranalam.in-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://ourappsworld.com"><img src="https://img.shields.io/badge/Studio-Our_Apps_World-2563EB?style=for-the-badge" alt="Our Apps World" /></a>
   <a href="https://apps.apple.com/us/developer/our-apps-world/id6804396136"><img src="https://img.shields.io/badge/App_Store-Our_Apps_World-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="App Store Our Apps World" /></a>
-  <a href="https://apps.apple.com/us/developer/imran-alam/id6771629591"><img src="https://img.shields.io/badge/App_Store-Imran_Alam-111827?style=for-the-badge&logo=apple&logoColor=white" alt="App Store Imran Alam" /></a>
   <a href="https://apps.microsoft.com/search/publisher?name=Our+Apps+World&hl=en-US&gl=IN"><img src="https://img.shields.io/badge/Microsoft_Store-Win11_Apps-0078D4?style=for-the-badge" alt="Microsoft Store" /></a>
   <a href="https://play.google.com/store/apps/dev?id=8173910242954228838"><img src="https://img.shields.io/badge/Google_Play-OAW_Infotech-01875F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play OAW Infotech" /></a>
 </p>
@@ -23,7 +22,7 @@
   <a href="mailto:hello@imranalam.in"><img src="https://img.shields.io/badge/Email-hello%40imranalam.in-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Experience-12%2B_Years-0284C7?style=flat-square" alt="12+ Years Experience" />
   <a href="https://apps.microsoft.com/search/publisher?name=Our+Apps+World&hl=en-US&gl=IN"><img src="https://img.shields.io/badge/Microsoft_Store-2_Live_Win11_Apps-0078D4?style=flat-square" alt="Microsoft Store Live Apps" /></a>
-  <a href="https://apps.apple.com/us/developer/our-apps-world/id6804396136"><img src="https://img.shields.io/badge/Apple_App_Store-13_Live_iOS_Apps-334155?style=flat-square&logo=apple&logoColor=white" alt="Apple App Store" /></a>
+  <a href="https://apps.apple.com/us/developer/our-apps-world/id6804396136"><img src="https://img.shields.io/badge/Apple_App_Store-8_Live_iOS_Apps-334155?style=flat-square&logo=apple&logoColor=white" alt="Apple App Store" /></a>
   <a href="https://play.google.com/store/apps/dev?id=6492736305191471347"><img src="https://img.shields.io/badge/Google_Play-50%2B_Live_Android_Apps-16A34A?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play 50+ Apps" /></a>
 </p>
 
@@ -38,7 +37,7 @@ I am a **Product Engineer, Software Architect, and Founder of [Our Apps World (O
 I own the full software lifecycle—from data modeling, security architecture, and native OS engineering to App Store, Microsoft Store, Google Play, and cloud production operations:
 
 - **Enterprise SaaS, ERP & LMS:** Multi-tenant platforms serving schools, clinics, fleets, CRM teams, and retail operations.
-- **Mobile Engineering (`iOS` & `Android`):** **13 live iOS apps** across the Apple App Store and **50+ live Android apps** on Google Play—offline-first, encrypted, and localized for global audiences.
+- **Mobile Engineering (`iOS` & `Android`):** **8 live iOS apps** on the Apple App Store and **50+ live Android apps** on Google Play—offline-first, encrypted, and localized for global audiences.
 - **Native Desktop Systems (`Windows 11` & `macOS`):** **WinUI 3 / .NET 10** and **Flutter** desktop apps published on the **Microsoft Store**, alongside signed & notarized **Swift** developer tools for macOS.
 - **Zero-Compromise Reliability:** AES-256 credential vaults, on-device OCR/AI, DPAPI/Keychain security, automated CI/CD releases, and sub-10ms API performance.
 
@@ -71,9 +70,9 @@ Published under **[Our Apps World on Microsoft Store](https://apps.microsoft.com
 
 ## Live iOS & Android Applications
 
-### Apple App Store — 13 Live iOS & iPadOS Apps
+### Apple App Store — 8 Live iOS & iPadOS Apps
 
-Published across **[Our Apps World](https://apps.apple.com/us/developer/our-apps-world/id6804396136)** (`8 apps`) and **[Imran Alam](https://apps.apple.com/us/developer/imran-alam/id6771629591)** (`5 apps`):
+Published under **[Our Apps World](https://apps.apple.com/us/developer/our-apps-world/id6804396136)**:
 
 | App | Category | What It Delivers | Live Stores |
 | :--- | :--- | :--- | :--- |
@@ -85,11 +84,6 @@ Published across **[Our Apps World](https://apps.apple.com/us/developer/our-apps
 | **Hisab-Kitab (PaisaNama)** | Finance | Zero-account offline SQLite personal income, expense, loan, and recurring bill ledger localized into 12 languages with full RTL support. | [App Store](https://apps.apple.com/us/app/hisab-kitab-expense-tracker/id6804396134) · [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.hisab_kitab) |
 | **MeerTrack - GPS Tracker** | Navigation | Real-time GPS vehicle & fleet monitoring app featuring live maps, geofences, instant alerts, and route/driver analytics. | [App Store](https://apps.apple.com/us/app/meertrack-gps-tracker/id6811611396) · [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.MeerTrack) · [Web](https://meertrack.in/) |
 | **myGPS Map Camera** | Photo & Video | Field-verification camera stamping live GPS coordinates, street addresses, Plus Codes, map tiles, and timestamps directly onto photos. | [App Store](https://apps.apple.com/us/app/mygps-map-camera/id6811581380) · [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.myCameraGPS) |
-| **OnceAgo: Home Maintenance Log** | Productivity | Calm, streak-free log for tracking home maintenance, routines, and recurring life tasks with clear elapsed-time visibility. | [App Store](https://apps.apple.com/us/app/onceago-home-maintenance-log/id6802768799) |
-| **PushRise: Push Up Counter** | Health & Fitness | Hands-free automated push-up counter with real-time rep counting, audio feedback, and form/depth checks. | [App Store](https://apps.apple.com/us/app/pushrise-push-up-counter/id6834714870) |
-| **GuessMe: Couples & BFF Quiz** | Games | Two-player pass-and-play quiz game for couples and friends to test how well they know each other on one device. | [App Store](https://apps.apple.com/us/app/guessme-couples-bff-quiz/id6828105469) |
-| **FlirtyQ: Date Night Questions** | Lifestyle | Curated deck of 1,200+ conversation prompts across 24 topics designed for couples and meaningful date nights. | [App Store](https://apps.apple.com/us/app/flirtyq-date-night-questions/id6771629589) |
-| **BuzzSlam: Game Show Buzzer** | Entertainment | Interactive trivia night suite combining a low-latency game-show buzzer, soundboard, round timers, and online multiplayer scoreboard. | [App Store](https://apps.apple.com/us/app/buzzslam-game-show-buzzer/id6840644815) |
 
 <details>
 <summary><b>More Live Android Apps on Google Play (50+ Live Apps Across Storefronts)</b> — click to expand</summary>
