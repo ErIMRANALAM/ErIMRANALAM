@@ -13,7 +13,8 @@
   <a href="https://ourappsworld.com"><img src="https://img.shields.io/badge/Studio-Our_Apps_World-2563EB?style=for-the-badge" alt="Our Apps World" /></a>
   <a href="https://apps.apple.com/us/developer/our-apps-world/id6804396136"><img src="https://img.shields.io/badge/App_Store-Our_Apps_World-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="App Store Our Apps World" /></a>
   <a href="https://apps.apple.com/us/developer/imran-alam/id6771629591"><img src="https://img.shields.io/badge/App_Store-Imran_Alam-111827?style=for-the-badge&logo=apple&logoColor=white" alt="App Store Imran Alam" /></a>
-  <a href="https://play.google.com/store/apps/dev?id=8173910242954228838"><img src="https://img.shields.io/badge/Google_Play-19_Live_Apps-01875F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+  <a href="https://apps.microsoft.com/search/publisher?name=Our+Apps+World&hl=en-US&gl=IN"><img src="https://img.shields.io/badge/Microsoft_Store-Win11_Apps-0078D4?style=for-the-badge" alt="Microsoft Store" /></a>
+  <a href="https://play.google.com/store/apps/dev?id=8173910242954228838"><img src="https://img.shields.io/badge/Google_Play-OAW_Infotech-01875F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play OAW Infotech" /></a>
 </p>
 
 <p>
@@ -21,9 +22,9 @@
   <a href="https://x.com/ErIMRANALAM"><img src="https://img.shields.io/badge/X-@ErIMRANALAM-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:hello@imranalam.in"><img src="https://img.shields.io/badge/Email-hello%40imranalam.in-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Experience-12%2B_Years-0284C7?style=flat-square" alt="12+ Years Experience" />
-  <img src="https://img.shields.io/badge/Microsoft_Store-2_Live_Win11_Apps-0078D4?style=flat-square" alt="Microsoft Store" />
-  <img src="https://img.shields.io/badge/Apple_App_Store-13_Live_iOS_Apps-334155?style=flat-square&logo=apple&logoColor=white" alt="Apple App Store" />
-  <img src="https://img.shields.io/badge/Shipped_Products-40%2B_Global-16A34A?style=flat-square" alt="40+ Products" />
+  <a href="https://apps.microsoft.com/search/publisher?name=Our+Apps+World&hl=en-US&gl=IN"><img src="https://img.shields.io/badge/Microsoft_Store-2_Live_Win11_Apps-0078D4?style=flat-square" alt="Microsoft Store Live Apps" /></a>
+  <a href="https://apps.apple.com/us/developer/our-apps-world/id6804396136"><img src="https://img.shields.io/badge/Apple_App_Store-13_Live_iOS_Apps-334155?style=flat-square&logo=apple&logoColor=white" alt="Apple App Store" /></a>
+  <a href="https://play.google.com/store/apps/dev?id=6492736305191471347"><img src="https://img.shields.io/badge/Google_Play-50%2B_Live_Android_Apps-16A34A?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play 50+ Apps" /></a>
 </p>
 
 </div>
@@ -37,7 +38,7 @@ I am a **Product Engineer, Software Architect, and Founder of [Our Apps World (O
 I own the full software lifecycle—from data modeling, security architecture, and native OS engineering to App Store, Microsoft Store, Google Play, and cloud production operations:
 
 - **Enterprise SaaS, ERP & LMS:** Multi-tenant platforms serving schools, clinics, fleets, CRM teams, and retail operations.
-- **Mobile Engineering (`iOS` & `Android`):** **13 live iOS apps** across the Apple App Store and **19 live Android apps** on Google Play—offline-first, encrypted, and localized for global audiences.
+- **Mobile Engineering (`iOS` & `Android`):** **13 live iOS apps** across the Apple App Store and **50+ live Android apps** on Google Play—offline-first, encrypted, and localized for global audiences.
 - **Native Desktop Systems (`Windows 11` & `macOS`):** **WinUI 3 / .NET 10** and **Flutter** desktop apps published on the **Microsoft Store**, alongside signed & notarized **Swift** developer tools for macOS.
 - **Zero-Compromise Reliability:** AES-256 credential vaults, on-device OCR/AI, DPAPI/Keychain security, automated CI/CD releases, and sub-10ms API performance.
 
@@ -46,6 +47,8 @@ I own the full software lifecycle—from data modeling, security architecture, a
 ## Windows 11 & Desktop Engineering
 
 ### Live on Microsoft Store (Windows 10 / 11)
+
+Published under **[Our Apps World on Microsoft Store](https://apps.microsoft.com/search/publisher?name=Our+Apps+World&hl=en-US&gl=IN)**:
 
 | Product | Stack | Capabilities & Highlights | Live Store & Product |
 | :--- | :--- | :--- | :--- |
@@ -89,23 +92,32 @@ Published across **[Our Apps World](https://apps.apple.com/us/developer/our-apps
 | **BuzzSlam: Game Show Buzzer** | Entertainment | Interactive trivia night suite combining a low-latency game-show buzzer, soundboard, round timers, and online multiplayer scoreboard. | [App Store](https://apps.apple.com/us/app/buzzslam-game-show-buzzer/id6840644815) |
 
 <details>
-<summary><b>More Live Android Apps on Google Play (19 Live Apps Total)</b> — click to expand</summary>
+<summary><b>More Live Android Apps on Google Play (50+ Live Apps Across Storefronts)</b> — click to expand</summary>
 
-Explore all apps on **[Google Play Developer Console](https://play.google.com/store/apps/dev?id=8173910242954228838)** and **[store.ourappsworld.com](https://store.ourappsworld.com/)**:
+Published across **[Our Apps World (OAW INFOTECH LLP)](https://play.google.com/store/apps/dev?id=8173910242954228838)** (`17 apps`), **[Our Apps World](https://play.google.com/store/apps/dev?id=6492736305191471347)** (`36 apps`), **[True-Software](https://play.google.com/store/apps/dev?id=9117564257803693385)**, and **[store.ourappsworld.com](https://store.ourappsworld.com/)**:
 
 | App | Category | Live Google Play Listing |
 | :--- | :--- | :--- |
 | **Trakium – Traccar GPS Tracking** | Fleet & Navigation | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.Trakium) |
+| **TrueTrack - Track Your Vehicle** | Fleet & Navigation | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.TrueTrack) |
 | **e-School - Online Learning App** | Education / ERP | [Google Play](https://play.google.com/store/apps/details?id=in.imranalam.app.sms) |
 | **msgGenie : Smart Business CRM** | Business / Messaging | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.msgGenie) |
+| **myCRM \| Business Manager** | Business / CRM | [Google Play](https://play.google.com/store/apps/details?id=in.imranalam.app.ams) |
 | **e-POS \| Billing \| Online App** | Retail & Cloud POS | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.epos_online) |
 | **e-POS \| Billing App** | Offline POS & Billing | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.smartpos) |
 | **eSalon - Salon POS & Business** | Salon & Appointment POS | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.salonmanagementsystem) |
 | **CashCue \| POS \| Billing App** | Billing & Ledger | [Google Play](https://play.google.com/store/apps/details?id=in.imranalam.app.CashCue) |
+| **Stockify - Shop Inventory** | Inventory & Retail | [Google Play](https://play.google.com/store/apps/details?id=com.nilodestudio.stockify) |
 | **Pomo Flow \| Offline Pomodoro** | Productivity | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.pomoflow) |
 | **PixWipe \| Background Removal** | Photo Utility | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.myBgRemover) |
 | **MyQR ScannerPro** | Utility / Barcode | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.myqrscannerpro) |
 | **MyNotes App Pro** | Productivity | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.mynotespro) |
+| **Digital School Bell System** | Education Utility | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.schoolbell) |
+| **e-Tracker - School Bus App** | School Fleet GPS | [Google Play](https://play.google.com/store/apps/details?id=in.imranalam.app.cablocation) |
+| **e-Academy, Online Learning App** | EdTech / LMS | [Google Play](https://play.google.com/store/apps/details?id=in.imranalam.app.etuition) |
+| **IAGI - Asynchronous Learning** | EdTech / College LMS | [Google Play](https://play.google.com/store/apps/details?id=in.ac.iadc.app) |
+| **IAGI - Helpdesk** | Campus Support | [Google Play](https://play.google.com/store/apps/details?id=in.edu.indianacademy.app.HelpDesk) |
+| **CTET Exam Preparation App** | Exam Prep | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.ctet) |
 | **TableTrek** | Adventure & Learning | [Google Play](https://play.google.com/store/apps/details?id=com.ourappsworld.app.TableTrek) |
 
 </details>
@@ -122,7 +134,7 @@ Explore all apps on **[Google Play Developer Console](https://play.google.com/st
 | **Carenza** | Healthcare / OPD | Connected outpatient clinic management platform pairing a public clinic portal with an authenticated doctor, staff, and patient workspace. | `PHP 8.3` · `MySQL 8` · `Dompdf` · `Playwright` | [Live Platform](https://carenza.in/) |
 | **Schedulr** | AI Social SaaS | AI-assisted content composer and multi-network scheduler automating publishing and analytics across Instagram, Facebook, X, and LinkedIn. | `AI Workflows` · `OAuth APIs` · `Scheduler` | [Live Platform](https://schedulr.in/) · [Case Study](https://imranalam.in/portfolio/schedulr) |
 | **e-POS Suite** | Retail & Salon POS | Offline-first billing ecosystem (**e-POS · eSalon · CashCue**) with barcode scanning, GST invoicing, SQLite sync, Bluetooth thermal printing, and web admin panels. | `PHP` · `MySQL` · `SQLite` · `Flutter` · `Android` | [Live Platform](https://e-pos.in/) · [Case Study](https://imranalam.in/portfolio/epos-suite) |
-| **MeerTrack & Trakium** | GPS & Fleet IoT | Multi-platform vehicle tracking apps supporting Google Maps, Apple Maps, OpenStreetMap, Traccar telemetry, geofences, and real-time driver alerts. | `Flutter` · `Traccar` · `Maps SDK` · `WebSockets` | [MeerTrack](https://meertrack.in/) · [Case Study](https://imranalam.in/portfolio/meertrack) · [TrueTrack](https://imranalam.in/portfolio/truetrack) |
+| **MeerTrack & Trakium** | GPS & Fleet IoT | Multi-platform vehicle tracking apps supporting Google Maps, Apple Maps, OpenStreetMap, Traccar telemetry, geofences, and real-time driver alerts. | `Flutter` · `Traccar` · `Maps SDK` · `WebSockets` | [MeerTrack](https://meertrack.in/) · [Case Study](https://imranalam.in/portfolio/meertrack) · [TrueTrack](https://imranalam.in/portfolio/truetrack) · [Play Store](https://play.google.com/store/apps/details?id=com.ourappsworld.app.TrueTrack) |
 | **Our Apps World** | Digital Studio | Multilingual global software studio (`EN · HI · AR · ES`) shipping custom web platforms, desktop tools, and mobile apps across international markets. | `Full Stack` · `Multi-Store` · `Cloud` | [Studio](https://ourappsworld.com/) · [App Portal](https://store.ourappsworld.com/) |
 
 <details>
@@ -141,6 +153,7 @@ Explore all apps on **[Google Play Developer Console](https://play.google.com/st
 - **HavenCore** — Apartment & gated-community ERP with offline dynamic UPI QR invoices, 6-digit gatekeeper pass verification, geofenced staff attendance, and Flutter resident app (`PHP 8.1+` · `Flutter` · `FCM`).
 - **Quicksy** — End-to-end quick-commerce platform comprising customer app, rider app, admin portal, and PHP REST API (`Flutter` · `PHP` · `MySQL`).
 - **PocketDocs** — Cross-platform offline Flutter office suite supporting native `.docx`, `.xlsx` (formula evaluator), `.pptx` (presenter mode), `.pdf`, and `.md` editing.
+- **myCRM** — Accounting, invoicing, and client operations suite paired with a Flutter mobile client ([Google Play](https://play.google.com/store/apps/details?id=in.imranalam.app.ams)).
 
 </details>
 
